@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="272" viewBox="0 0 920 272" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Matheus Pereira Bernardes — AI Engineering Senior II</title>
+  <desc id="hero-desc">Obsidian mission-control hero banner for Matheus Pereira Bernardes with animated neural agent topology, telemetry waveform, and credentials.</desc>
+
+  <defs>
+    <linearGradient id="bg-hero" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#0d111a"/>
+      <stop offset="0.6" stop-color="#080b11"/>
+      <stop offset="1" stop-color="#05070b"/>
+    </linearGradient>
+    <radialGradient id="top-spotlight" cx="76%" cy="18%" r="54%">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.18"/>
+      <stop offset="0.48" stop-color="#38bdf8" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#05070b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.28"/>
+      <stop offset="0.6" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim-hero" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1e293b" stop-opacity="0.25"/>
+      <stop offset="0.22" stop-color="#60a5fa" stop-opacity="0.5"/>
+      <stop offset="0.58" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="0.85" stop-color="#2563eb" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#1e293b" stop-opacity="0.25"/>
+    </linearGradient>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#334155" fill-opacity="0.48"/>
+    </pattern>
+    <linearGradient id="grid-mask-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#080b11" stop-opacity="0.92"/>
+      <stop offset="0.48" stop-color="#080b11" stop-opacity="0.68"/>
+      <stop offset="1" stop-color="#080b11" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="wave-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.08"/>
+      <stop offset="0.4" stop-color="#3b82f6" stop-opacity="0.72"/>
+      <stop offset="0.8" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#93c5fd" stop-opacity="0.08"/>
+    </linearGradient>
+    <clipPath id="hero-clip">
+      <rect width="920" height="272" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+
+    .enter-1 { animation: rise 420ms cubic-bezier(0.23, 1, 0.32, 1) both; }
+    .enter-2 { animation: rise 440ms cubic-bezier(0.23, 1, 0.32, 1) 60ms both; }
+    .enter-3 { animation: rise 460ms cubic-bezier(0.23, 1, 0.32, 1) 110ms both; }
+    .enter-4 { animation: rise 480ms cubic-bezier(0.23, 1, 0.32, 1) 150ms both; }
+
+    .orbit-cw { transform-origin: 0px 0px; animation: spinCW 22s linear infinite; }
+    .orbit-ccw { transform-origin: 0px 0px; animation: spinCCW 30s linear infinite; }
+
+    .sig-a { stroke-dasharray: 12 160; animation: pulsePath 3.4s cubic-bezier(0.77, 0, 0.175, 1) infinite; }
+    .sig-b { stroke-dasharray: 12 170; animation: pulsePath 4.0s cubic-bezier(0.77, 0, 0.175, 1) 1.0s infinite; }
+    .sig-c { stroke-dasharray: 10 130; animation: pulsePath 3.0s cubic-bezier(0.77, 0, 0.175, 1) 1.7s infinite; }
+    .sig-d { stroke-dasharray: 12 220; animation: pulsePath 4.8s cubic-bezier(0.77, 0, 0.175, 1) 2.3s infinite; }
+
+    .wave-flow { stroke-dasharray: 52 216; animation: waveSlide 3.8s linear infinite; }
+    .led-live { animation: breathe 2.4s ease-in-out infinite; }
+    .led-cyan { animation: breathe 3.1s ease-in-out 0.8s infinite; }
+
+    @keyframes rise {
+      from { opacity: 0.92; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes pulsePath {
+      0% { stroke-dashoffset: 175; opacity: 0; }
+      14% { opacity: 1; }
+      86% { opacity: 1; }
+      100% { stroke-dashoffset: -175; opacity: 0; }
+    }
+    @keyframes waveSlide {
+      from { stroke-dashoffset: 268; }
+      to { stroke-dashoffset: -268; }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.42; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .enter-1, .enter-2, .enter-3, .enter-4 { opacity: 1; transform: none; animation: none; }
+      .orbit-cw, .orbit-ccw, .sig-a, .sig-b, .sig-c, .sig-d, .wave-flow { animation: none; }
+      .sig-a, .sig-b, .sig-c, .sig-d { opacity: 0; }
+      .led-live, .led-cyan { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#hero-clip)">
+    <!-- Obsidian base + precision dot matrix + overhead ambient dome -->
+    <rect width="920" height="272" fill="url(#bg-hero)"/>
+    <rect width="920" height="272" fill="url(#dot-grid)"/>
+    <rect width="920" height="272" fill="url(#grid-mask-grad)"/>
+    <rect width="920" height="272" fill="url(#top-spotlight)"/>
+
+    <!-- Machined top edge light reflection -->
+    <line x1="20" y1="0.8" x2="900" y2="0.8" stroke="url(#rim-hero)" stroke-width="1.4"/>
+
+    <!-- RIGHT: Kinetic Multi-Agent Telemetry Constellation -->
+    <g transform="translate(556, 20)">
+      <g class="enter-4">
+        <!-- Subtle core radial light -->
+        <circle cx="176" cy="100" r="78" fill="url(#core-glow)"/>
+
+        <!-- Static structural signal bus -->
+        <path d="M 76 42 H 104 Q 116 42 116 54 V 88 Q 116 100 128 100 H 140" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+        <path d="M 76 158 H 104 Q 116 158 116 146 V 112 Q 116 100 128 100 H 140" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+        <path d="M 212 100 H 264" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+        <path d="M 294 114 V 164 Q 294 176 282 176 H 188 Q 176 176 176 164 V 136" fill="none" stroke="#1e293b" stroke-width="1.1" stroke-dasharray="3 3"/>
+
+        <!-- Kinetic optical packets -->
+        <path d="M 76 42 H 104 Q 116 42 116 54 V 88 Q 116 100 128 100 H 140" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" class="sig-a"/>
+        <path d="M 76 158 H 104 Q 116 158 116 146 V 112 Q 116 100 128 100 H 140" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" class="sig-b"/>
+        <path d="M 212 100 H 264" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" class="sig-c"/>
+        <path d="M 294 114 V 164 Q 294 176 282 176 H 188 Q 176 176 176 164 V 136" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" class="sig-d"/>
+
+        <!-- Node 1: Hybrid RAG -->
+        <rect x="0" y="26" width="76" height="32" rx="7" fill="#0d121c" stroke="#243044" stroke-width="1"/>
+        <circle cx="13" cy="42" r="2.5" fill="#38bdf8" class="led-cyan"/>
+        <text x="23" y="45.5" class="mono" font-size="10" font-weight="600" fill="#e2e8f0">RAG</text>
+
+        <!-- Node 2: Meta Cloud -->
+        <rect x="0" y="142" width="76" height="32" rx="7" fill="#0d121c" stroke="#243044" stroke-width="1"/>
+        <circle cx="13" cy="158" r="2.5" fill="#38bdf8" class="led-cyan"/>
+        <text x="23" y="161.5" class="mono" font-size="10" font-weight="600" fill="#e2e8f0">META</text>
+
+        <!-- Center Core: Rotating Precision Orbital Agent Engine -->
+        <g transform="translate(176, 100)">
+          <circle r="44" fill="none" stroke="#1e293b" stroke-width="1"/>
+          <circle r="44" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="18 28 6 24" class="orbit-cw"/>
+          <circle r="35" fill="#0b0f18" stroke="#334155" stroke-width="1"/>
+          <circle r="35" fill="none" stroke="#60a5fa" stroke-opacity="0.55" stroke-width="1.1" stroke-dasharray="10 38" class="orbit-ccw"/>
+          <text x="0" y="-2" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.06em" fill="#f8fafc">AGENT</text>
+          <text x="0" y="11" text-anchor="middle" class="mono" font-size="8.5" fill="#38bdf8">CORE</text>
+        </g>
+
+        <!-- Output Node: Shadow Eval -->
+        <rect x="264" y="84" width="66" height="32" rx="7" fill="#0d121c" stroke="#1d3b66" stroke-width="1"/>
+        <circle cx="277" cy="100" r="2.5" fill="#60a5fa" class="led-live"/>
+        <text x="287" y="103.5" class="mono" font-size="10" font-weight="600" fill="#e2e8f0">EVAL</text>
+
+        <!-- Feedback pill -->
+        <text x="235" y="170" text-anchor="middle" class="mono" font-size="9" fill="#64748b">shadow · trace</text>
+
+        <!-- Subtle telemetry oscilloscope waveform at bottom right -->
+        <g transform="translate(0, 192)">
+          <path d="M 0 12 L 48 12 L 62 12 L 72 3 L 82 21 L 92 7 L 102 12 L 166 12 L 178 4 L 188 20 L 198 12 L 266 12 L 278 6 L 288 18 L 298 12 L 330 12" fill="none" stroke="#263348" stroke-width="1.2"/>
+          <path d="M 0 12 L 48 12 L 62 12 L 72 3 L 82 21 L 92 7 L 102 12 L 166 12 L 178 4 L 188 20 L 198 12 L 266 12 L 278 6 L 288 18 L 298 12 L 330 12" fill="none" stroke="url(#wave-grad)" stroke-width="2" stroke-linecap="round" class="wave-flow"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- LEFT: Editorial Identity & Telemetry Readout -->
+    <g transform="translate(38, 46)">
+      <g class="enter-1">
+        <text x="0" y="28" class="sans" font-size="33" font-weight="700" letter-spacing="-0.035em" fill="#f8fafc">Matheus Pereira Bernardes</text>
+      </g>
+
+      <g class="enter-2">
+        <text x="0" y="58" class="sans" font-size="15" font-weight="400" fill="#94a3b8">AI Engineering Senior II · Applied AI, Agents &amp; Production Automation</text>
+        <line x1="0" y1="80" x2="482" y2="80" stroke="#1e293b" stroke-width="1"/>
+      </g>
+
+      <g class="enter-3">
+        <!-- Certified credentials telemetry line -->
+        <rect x="0" y="96" width="468" height="32" rx="8" fill="#0c111b" stroke="#1b2b48" stroke-width="1"/>
+        <circle cx="15" cy="112" r="3" fill="#38bdf8" class="led-live"/>
+        <text x="27" y="116" class="mono" font-size="11" font-weight="600" fill="#e2e8f0">Google AI Professional Certificate<tspan fill="#475569">  ·  </tspan><tspan fill="#38bdf8">Meta Tech Provider</tspan></text>
+
+        <!-- Technical focus -->
+        <text x="0" y="154" class="mono" font-size="10.5" fill="#94a3b8">TypeScript · Node.js · Python · LangGraph · Hybrid RAG · Shadow Agents · LangSmith</text>
+      </g>
+    </g>
+
+    <!-- Bottom Full-Width Console Status Strip -->
+    <g transform="translate(0, 232)">
+      <line x1="0" y1="0" x2="920" y2="0" stroke="#172030" stroke-width="1"/>
+      <rect x="0" y="1" width="920" height="39" fill="#06080e" fill-opacity="0.78"/>
+      <g class="enter-3">
+        <circle cx="42" cy="20" r="2.8" fill="#38bdf8" class="led-live"/>
+        <text x="54" y="23.5" class="mono" font-size="10" fill="#cbd5e1">MAVI.AI (AI Eng Senior II)<tspan fill="#475569">  //  </tspan>Grupo KAMI (Founder &amp; CTO)<tspan fill="#475569">  //  </tspan>FIRST Robotics Judge<tspan fill="#475569">  //  </tspan>EN-B2</text>
+        <text x="884" y="23.5" text-anchor="end" class="mono" font-size="10" fill="#38bdf8">SYS://ONLINE</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="919" height="271" rx="13.5" fill="none" stroke="#1e293b" stroke-width="1"/>
+</svg>

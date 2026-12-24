@@ -1,0 +1,36 @@
+name: Update Profile Telemetry SVG
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate telemetry SVG from GitHub GraphQL API
+        env:
+          GH_TOKEN: ${{ secrets.TELEMETRY_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_telemetry.py --username TheuusWmv --output assets/telemetry.svg
+
+      - name: Commit updated telemetry SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync live github telemetry svg"
+            git push
+          fi
